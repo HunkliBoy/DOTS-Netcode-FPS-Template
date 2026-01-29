@@ -1,0 +1,8 @@
+﻿<Solution>
+  <Project Path="Unity.Physics.Custom.csproj" />
+  <Project Path="Unity.Physics.Custom.Editor.csproj" />
+  <Project Path="Client.Runtime.csproj" />
+  <Project Path="Shared.Runtime.csproj" />
+  <Project Path="Server.Runtime.csproj" />
+  <Project Path="Shared.Runtime.Utilities.csproj" />
+</Solution>

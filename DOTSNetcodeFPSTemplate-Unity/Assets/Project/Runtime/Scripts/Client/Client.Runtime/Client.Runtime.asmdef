@@ -1,0 +1,35 @@
+{
+    "name": "Client.Runtime",
+    "rootNamespace": "Client.Runtime",
+    "references": [
+        "GUID:30e31e88a81efcd4d9c7ce8390d021f6",
+        "GUID:734d92eba21c94caba915361bd5ac177",
+        "GUID:d8b63aba1907145bea998dd612889d6b",
+        "GUID:e0cd26848372d4e5c891c569017e11f1",
+        "GUID:2665a8d13d1b3f18800f46e256720795",
+        "GUID:953adc2a6b8b4e3c8df5b728bcd546e9",
+        "GUID:f2d49d9fa7e7eb3418e39723a7d3b92f",
+        "GUID:a5baed0c9693541a5bd947d336ec7659",
+        "GUID:c6b2d9e5989888642a6e5228405756e5",
+        "GUID:fba13774ff4078041871f6741c062151",
+        "GUID:47ffd20073c28cc43a6d46780e046045",
+        "GUID:58fe22c0c9e78a14bb1da0300a85b844",
+        "GUID:75469ad4d38634e559750d17036d5f7c",
+        "GUID:8819f35a0fc84499b990e90a4ca1911f",
+        "GUID:e666fb332bb8f492b9617801d3f9d47c",
+        "GUID:63afb046c8423dd448ae7aba042ea63d"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [
+        "CloudRendering",
+        "WindowsStandalone32Server",
+        "WindowsStandalone64Server"
+    ],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": false,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

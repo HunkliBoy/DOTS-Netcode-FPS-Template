@@ -1,0 +1,25 @@
+using Unity.Entities;
+using Unity.Transforms;
+
+
+namespace Client.Runtime
+{
+
+    [UpdateInGroup(typeof(PresentationSystemGroup))]
+    public sealed partial class MainCameraSystem : SystemBase
+    {
+        protected override void OnUpdate()
+        {
+            if (MainGameObjectCamera.Instance != null && SystemAPI.HasSingleton<MainEntityCamera>())
+            {
+                Entity mainEntityCameraEntity = SystemAPI.GetSingletonEntity<MainEntityCamera>();
+                MainEntityCamera mainEntityCamera = SystemAPI.GetSingleton<MainEntityCamera>();
+                LocalToWorld targetLocalToWorld = SystemAPI.GetComponent<LocalToWorld>(mainEntityCameraEntity);
+
+                MainGameObjectCamera.Instance.transform.SetPositionAndRotation(targetLocalToWorld.Position,
+                    targetLocalToWorld.Rotation);
+                MainGameObjectCamera.Instance.fieldOfView = mainEntityCamera.CurrentFoV;
+            }
+        }
+    }
+}
